@@ -1,1 +1,3 @@
-Welcome to the Linen wiki!
+# Welcome to Linen
+
+You may find documentation [here](../Documentation).
