@@ -25,7 +25,7 @@ Param | Type | Description
 ------------ | ------------- | -------------
 x | `float` or `string` | The x coordinate the component will be.
 
-### .setX(y)
+### .setY(y)
 Set the y coordinate of the component.
 
 Param | Type | Description
